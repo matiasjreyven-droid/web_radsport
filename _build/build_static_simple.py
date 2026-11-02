@@ -32,9 +32,15 @@ def bake(t, _id, content):
 def build_brand(b):
     cfg = CFG[b]; bd = ROOT/'marcas'/b
     src = (bd/'producto.html').read_text(encoding='utf-8')
-    # patch template: FORCE_ID + guard del title (idempotente)
+    # patch template: FORCE_ID + guard del title (idempotente).
+    # Cubre ambas formas de leer el id: params.get('id') y new URLSearchParams(...).get('id')
     if 'window.FORCE_ID' not in src:
-        src = src.replace("params.get('id')", "(window.FORCE_ID||params.get('id'))", 1)
+        if "params.get('id')" in src:
+            src = src.replace("params.get('id')", "(window.FORCE_ID||params.get('id'))", 1)
+        else:
+            src = src.replace(
+                "const id = new URLSearchParams(location.search).get('id');",
+                "const id = window.FORCE_ID || new URLSearchParams(location.search).get('id');", 1)
         src = src.replace("document.title =", "if(!window.FORCE_ID) document.title =", 1)
         (bd/'producto.html').write_text(src, encoding='utf-8')
     P = json.loads(re.search(r'const PRODUCTS\s*=\s*(\{.*?\});', src, re.S).group(1))
