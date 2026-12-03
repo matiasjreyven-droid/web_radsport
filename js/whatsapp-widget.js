@@ -7,6 +7,7 @@
   "use strict";
   var PHONE_DEALER = "5491135713234"; // Quiero ser punto de venta
   var PHONE_BUY = "5491177418982";    // Me interesa un producto
+  var PHONE_INDUSTRIAL = "5491135713234"; // Autoelevador / Industrial
   var BRANDS = [
     { name: "CST",          logo: "/img/logos/cst.png" },
     { name: "Leo Vince",    logo: "/img/logos/leovince.png" },
@@ -27,6 +28,7 @@
   function msgBuy(brand) {
     return "¡Hola! Me interesa un producto de " + brand + " de Radsport Geist. ¿Me podrían asesorar?";
   }
+  var MSG_INDUSTRIAL = "¡Hola! Me interesan las cubiertas de autoelevador / industriales CST de Radsport Geist. ¿Me podrían asesorar?";
 
   var RED = '#D32F2F', RED_DARK = '#B71C1C';
   var CSS = ''
@@ -111,11 +113,14 @@
       var opts = el("div", "rsw-opts");
       var oBuy = el("button", "rsw-opt",
         '<span class="rsw-ico">🛒</span><span>Me interesa un producto<span class="rsw-opt-sub">Te asesoramos según la marca</span></span>');
+      var oIndustrial = el("button", "rsw-opt",
+        '<span class="rsw-ico">🏭</span><span>Autoelevador / Industrial<span class="rsw-opt-sub">Cubiertas CST para maquinaria</span></span>');
       var oDealer = el("button", "rsw-opt",
         '<span class="rsw-ico">🤝</span><span>Quiero ser punto de venta<span class="rsw-opt-sub">Comercializá nuestras marcas</span></span>');
       oBuy.addEventListener("click", renderBrands);
+      oIndustrial.addEventListener("click", function () { go(PHONE_INDUSTRIAL, MSG_INDUSTRIAL); });
       oDealer.addEventListener("click", function () { go(PHONE_DEALER, MSG_DEALER); });
-      opts.appendChild(oBuy); opts.appendChild(oDealer);
+      opts.appendChild(oBuy); opts.appendChild(oDealer); opts.appendChild(oIndustrial);
       content.appendChild(opts);
     }
 
