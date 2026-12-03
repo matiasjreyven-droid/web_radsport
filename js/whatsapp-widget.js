@@ -114,7 +114,7 @@
       var oBuy = el("button", "rsw-opt",
         '<span class="rsw-ico">🛒</span><span>Me interesa un producto<span class="rsw-opt-sub">Te asesoramos según la marca</span></span>');
       var oIndustrial = el("button", "rsw-opt",
-        '<span class="rsw-ico">🏭</span><span>Autoelevador / Industrial<span class="rsw-opt-sub">Cubiertas CST para maquinaria</span></span>');
+        '<span class="rsw-ico">🏭</span><span>Autoelevador / Industrial<span class="rsw-opt-sub">Cubiertas CST para autoelevadores</span></span>');
       var oDealer = el("button", "rsw-opt",
         '<span class="rsw-ico">🤝</span><span>Quiero ser punto de venta<span class="rsw-opt-sub">Comercializá nuestras marcas</span></span>');
       oBuy.addEventListener("click", renderBrands);
