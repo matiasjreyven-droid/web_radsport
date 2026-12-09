@@ -33,7 +33,13 @@
     /* Header sin el hueco heredado (la brand-bar ya libera el nav fijo) */
     .page-header{ padding:1.1rem 1.2rem .3rem !important; }
     .search-bar{ padding:0 1.2rem; }
-    .filters{ padding:0 1.2rem; gap:.45rem; }
+    /* Filtros de categoría/sub: una sola fila que se desliza (pills), en vez de
+       varias filas disparejas con borde dentado. Scroll horizontal táctil. */
+    .filters{ flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start;
+        gap:.5rem; padding:.1rem 1.2rem .35rem; -webkit-overflow-scrolling:touch;
+        scroll-snap-type:x proximity; scrollbar-width:none; }
+    .filters::-webkit-scrollbar{ display:none; }
+    .filter-btn{ flex:0 0 auto; white-space:nowrap; scroll-snap-align:start; }
 
     /* Barra de segmentos (Todos/Moto/ATV…): segmented control compacto,
        no el pill negro gigante con el texto partido en vertical */
