@@ -325,7 +325,7 @@
                 <div class="color-selector">
                     <div class="color-selector-header">
                         <span class="color-selector-label">Color</span>
-                        <span class="color-selector-current" id="colorCurrent">Black Neon Yellow · Próximamente</span>
+                        <span class="color-selector-current" id="colorCurrent">Black Neon Yellow · Nuevo</span>
                     </div>
                     <div class="color-swatches" id="colorSwatches"></div>
                 </div>
@@ -579,7 +579,7 @@
             const color = COLORS.find(c => c.id === colorId);
             mainImg.src = color.angles[0];
             mainImg.alt = 'SHOT Climatic ' + color.name;
-            currentColorEl.textContent = color.name + (color.soon ? ' · Próximamente' : '');
+            currentColorEl.textContent = color.name + (color.soon ? ' · Nuevo' : '');
             swatchesEl.querySelectorAll('.color-swatch').forEach(s => {
                 s.classList.toggle('active', s.dataset.colorId === colorId);
             });

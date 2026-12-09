@@ -431,7 +431,7 @@
         /* Color thumbs (mini fotos colores disponibles) */
         .product-card-color-thumbs { display: flex; gap: 0.4rem; margin-top: 0.7rem; flex-wrap: wrap; align-items: center; }
         .product-card-color-thumbs img { width: 56px; height: 56px; object-fit: contain; border-radius: 6px; border: 1px solid #e0e0e0; padding: 3px; background: white; }
-        .card-soon-badge { position: absolute; top: 12px; left: 12px; z-index: 3; background: #111; color: #fff; font-size: 0.64rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 11px; border-radius: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.22); }
+        .card-soon-badge, .card-new-badge { position: absolute; top: 12px; left: 12px; z-index: 3; background: #111; color: #fff; font-size: 0.64rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 11px; border-radius: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.22); }
         .product-card-content.soon { color: #111; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.01em; margin-top: 0.6rem; }
         .product-card-color-more { display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 6px; background: #f5f5f5; border: 1px solid #ddd; font-size: 0.85rem; font-weight: 700; color: var(--brand-subtle); }
         /* Conjunto: jersey arriba + pantalón abajo, compacto */
@@ -610,6 +610,7 @@
     <style id="global-card-fixes-8920">
         .card-sold-badge { position: absolute; top: 12px; left: 12px; z-index: 3; background: #9e2b25; color: #fff; font-size: 0.64rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 11px; border-radius: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.22); }
     </style>
+    <link rel="stylesheet" href="/css/mobile.css?v=1">
 </head>
 <body>
 
@@ -1541,7 +1542,7 @@
 
         <a href="marcas/shot/producto-casco-lite.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto" data-brand="shot" data-name="shot lite casco">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/Lite-glory-red-pearly.png" alt="SHOT Lite" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/Lite-glory-red-pearly.png" alt="SHOT Lite" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Lite</h3>
@@ -1551,7 +1552,7 @@
 
         <a href="marcas/shot/producto-casco-speed.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto" data-brand="shot" data-name="shot speed casco">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/Speed-wave-black-white-pearly.png" alt="SHOT Speed" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/Speed-wave-black-white-pearly.png" alt="SHOT Speed" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Speed</h3>
@@ -1561,7 +1562,7 @@
 
         <a href="marcas/shot/producto-casco-furious.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto" data-brand="shot" data-name="shot furious casco">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/Furious-miami-orange-glossy.png" alt="SHOT Furious" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/Furious-miami-orange-glossy.png" alt="SHOT Furious" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Furious</h3>
@@ -1571,7 +1572,7 @@
 
         <a href="marcas/shot/producto-casco-drop.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto" data-brand="shot" data-name="shot drop casco">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/Drop-black-matt.png" alt="SHOT Drop" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/Drop-black-matt.png" alt="SHOT Drop" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Drop</h3>
@@ -1601,7 +1602,7 @@
 
         <a href="marcas/shot/producto-bota-race-6.html" class="product-card" data-category="botas" data-segment="moto" data-brand="shot" data-name="shot race 6 bota">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/Race-6-black-white-gold.png" alt="SHOT Race 6" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/Race-6-black-white-gold.png" alt="SHOT Race 6" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Bota</div>
                 <h3>Race 6</h3>
@@ -1641,7 +1642,7 @@
 
         <a href="marcas/shot/producto-bota-atv-trail-adventure.html" class="product-card" data-category="botas" data-segment="moto" data-brand="shot" data-name="shot atv / trail adventure bota">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/atv-shoes-black.png" alt="SHOT ATV / Trail" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/atv-shoes-black.png" alt="SHOT ATV / Trail" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Bota</div>
                 <h3>ATV / Trail Adventure</h3>
@@ -1775,7 +1776,7 @@
 
         <a href="marcas/shot/producto-guantes-vision.html" class="product-card" data-category="guantes" data-segment="moto" data-brand="shot" data-name="shot vision guante">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/vision-tech-grey.png" alt="SHOT Vision" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/vision-tech-grey.png" alt="SHOT Vision" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Guante</div>
                 <h3>Vision</h3>
@@ -1785,7 +1786,7 @@
 
         <a href="marcas/shot/producto-guantes-drift.html" class="product-card" data-category="guantes" data-segment="moto" data-brand="shot" data-name="shot drift guante">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/drift-onyx-black.png" alt="SHOT Drift" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/drift-onyx-black.png" alt="SHOT Drift" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Guante</div>
                 <h3>Drift</h3>
@@ -1849,7 +1850,7 @@
 
         <a href="marcas/shot/producto-proteccion-codera-optimal.html" class="product-card" data-category="protecciones" data-segment="moto" data-brand="shot" data-name="shot codera optimal 2.0 protección">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/codera-optimal-black-neon-yellow.png" alt="SHOT Codera Optimal 2.0" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/codera-optimal-black-neon-yellow.png" alt="SHOT Codera Optimal 2.0" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Protección</div>
                 <h3>Codera Optimal 2.0</h3>
@@ -1879,7 +1880,7 @@
 
         <a href="marcas/shot/producto-campera-climatic.html" class="product-card" data-category="camperas" data-segment="moto" data-brand="shot" data-name="shot climatic campera">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/climatic-black-neon-yellow.png" alt="SHOT Climatic" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/climatic-black-neon-yellow.png" alt="SHOT Climatic" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Campera</div>
                 <h3>Climatic</h3>
@@ -1919,7 +1920,7 @@
 
         <a href="marcas/shot/producto-bota-race-2-kid.html" class="product-card" data-category="ninos" data-subcategory="botas" data-segment="moto" data-brand="shot" data-name="shot race 2 kid bota · niños">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/Race-2-Kid-black.png" alt="SHOT Race 2 Kid" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/Race-2-Kid-black.png" alt="SHOT Race 2 Kid" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Bota · Niños</div>
                 <h3>Race 2 Kid</h3>
@@ -1982,7 +1983,7 @@
 
         <a href="marcas/shot/producto-repuesto-pinlock.html" class="product-card" data-category="repuestos" data-segment="moto" data-brand="shot" data-name="shot pinlock max vision repuesto">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/pinlock-max-vision.png" alt="SHOT Pinlock Max Vision" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/pinlock-max-vision.png" alt="SHOT Pinlock Max Vision" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Pinlock Max Vision</h3>
@@ -1992,7 +1993,7 @@
 
         <a href="marcas/shot/producto-repuesto-visera-furious.html" class="product-card" data-category="repuestos" data-segment="moto" data-brand="shot" data-name="shot visera furious repuesto">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/visera-furious-black.png" alt="SHOT Visera Furious" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/visera-furious-black.png" alt="SHOT Visera Furious" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Visera Furious</h3>
@@ -2002,7 +2003,7 @@
 
         <a href="marcas/shot/producto-repuesto-visera-lite.html" class="product-card" data-category="repuestos" data-segment="moto" data-brand="shot" data-name="shot visera lite repuesto">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/visera-lite-black.png" alt="SHOT Visera Lite" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/visera-lite-black.png" alt="SHOT Visera Lite" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Visera Lite</h3>
@@ -2012,7 +2013,7 @@
 
         <a href="marcas/shot/producto-repuesto-visera-speed.html" class="product-card" data-category="repuestos" data-segment="moto" data-brand="shot" data-name="shot visera speed repuesto">
             <div class="product-card-brand"><img src="img/logos/shot.png" alt="SHOT"></div>
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="marcas/shot/productos/visera-speed-black.png" alt="SHOT Visera Speed" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="marcas/shot/productos/visera-speed-black.png" alt="SHOT Visera Speed" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Visera Speed</h3>
@@ -3273,6 +3274,7 @@
       });
     })();
     </script>
+    <script src="/js/mobile-nav.js?v=1" defer></script>
     <script src="/js/whatsapp-widget.js?v=3" defer></script>
 </body>
 </html>

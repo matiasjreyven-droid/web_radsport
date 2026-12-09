@@ -356,7 +356,7 @@
         .product-card-variants { margin-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.3rem; }
         .variant-tag { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.5px; padding: 0.2rem 0.5rem; border: 1px solid #ddd; border-radius: 3px; color: var(--brand-subtle); background: #fafafa; font-weight: 500; }
         .product-card-content { margin-top: 0.5rem; font-size: 0.7rem; color: var(--brand-subtle); }
-        .card-soon-badge { position: absolute; top: 12px; left: 12px; z-index: 3;
+        .card-soon-badge, .card-new-badge { position: absolute; top: 12px; left: 12px; z-index: 3;
             background: #111; color: #fff; font-size: 0.64rem; font-weight: 800;
             letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 11px;
             border-radius: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.22); }
@@ -605,6 +605,7 @@
         .product-card-color-thumbs img,.product-card-color-more{flex:0 1 56px;min-width:0;height:auto;aspect-ratio:1/1;}
         .product-card[data-category="conjuntos"] .product-card-color-thumbs img{flex:0 1 64px;aspect-ratio:64/56;}
     </style>
+    <link rel="stylesheet" href="/css/mobile.css?v=1">
 </head>
 <body>
 
@@ -695,7 +696,7 @@
     <div class="products-grid" id="productsGrid">
 
         <a href="producto-casco-lite.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/Lite-glory-red-pearly.png" alt="SHOT Lite" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/Lite-glory-red-pearly.png" alt="SHOT Lite" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Lite</h3>
@@ -704,7 +705,7 @@
         </a>
 
         <a href="producto-casco-speed.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/Speed-wave-black-white-pearly.png" alt="SHOT Speed" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/Speed-wave-black-white-pearly.png" alt="SHOT Speed" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Speed</h3>
@@ -713,7 +714,7 @@
         </a>
 
         <a href="producto-casco-furious.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/Furious-miami-orange-glossy.png" alt="SHOT Furious" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/Furious-miami-orange-glossy.png" alt="SHOT Furious" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Furious</h3>
@@ -722,7 +723,7 @@
         </a>
 
         <a href="producto-casco-drop.html" class="product-card" data-category="cascos" data-subcategory="cross-enduro" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/Drop-black-matt.png" alt="SHOT Drop" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/Drop-black-matt.png" alt="SHOT Drop" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Casco</div>
                 <h3>Drop</h3>
@@ -749,7 +750,7 @@
         </a>
 
         <a href="producto-bota-race-6.html" class="product-card" data-category="botas" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/Race-6-black-white-gold.png" alt="SHOT Race 6" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/Race-6-black-white-gold.png" alt="SHOT Race 6" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Bota</div>
                 <h3>Race 6</h3>
@@ -785,7 +786,7 @@
         </a>
 
         <a href="producto-bota-atv-trail-adventure.html" class="product-card" data-category="botas" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/atv-shoes-black.png" alt="SHOT ATV / Trail" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/atv-shoes-black.png" alt="SHOT ATV / Trail" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Bota</div>
                 <h3>ATV / Trail Adventure</h3>
@@ -908,7 +909,7 @@
         </a>
 
         <a href="producto-guantes-vision.html" class="product-card" data-category="guantes" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/vision-tech-grey.png" alt="SHOT Vision" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/vision-tech-grey.png" alt="SHOT Vision" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Guante</div>
                 <h3>Vision</h3>
@@ -917,7 +918,7 @@
         </a>
 
         <a href="producto-guantes-drift.html" class="product-card" data-category="guantes" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/drift-onyx-black.png" alt="SHOT Drift" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/drift-onyx-black.png" alt="SHOT Drift" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Guante</div>
                 <h3>Drift</h3>
@@ -974,7 +975,7 @@
         </a>
 
         <a href="producto-proteccion-codera-optimal.html" class="product-card" data-category="protecciones" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/codera-optimal-black-neon-yellow.png" alt="SHOT Codera Optimal 2.0" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/codera-optimal-black-neon-yellow.png" alt="SHOT Codera Optimal 2.0" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Protección</div>
                 <h3>Codera Optimal 2.0</h3>
@@ -1001,7 +1002,7 @@
         </a>
 
         <a href="producto-campera-climatic.html" class="product-card" data-category="camperas" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/climatic-black-neon-yellow.png" alt="SHOT Climatic" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/climatic-black-neon-yellow.png" alt="SHOT Climatic" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Campera</div>
                 <h3>Climatic</h3>
@@ -1037,7 +1038,7 @@
         </a>
 
         <a href="producto-bota-race-2-kid.html" class="product-card" data-category="ninos" data-subcategory="botas" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/Race-2-Kid-black.png" alt="SHOT Race 2 Kid" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/Race-2-Kid-black.png" alt="SHOT Race 2 Kid" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Bota · Niños</div>
                 <h3>Race 2 Kid</h3>
@@ -1093,7 +1094,7 @@
         </a>
 
         <a href="producto-repuesto-pinlock.html" class="product-card" data-category="repuestos" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/pinlock-max-vision.png" alt="SHOT Pinlock Max Vision" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/pinlock-max-vision.png" alt="SHOT Pinlock Max Vision" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Pinlock Max Vision</h3>
@@ -1102,7 +1103,7 @@
         </a>
 
         <a href="producto-repuesto-visera-furious.html" class="product-card" data-category="repuestos" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/visera-furious-black.png" alt="SHOT Visera Furious" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/visera-furious-black.png" alt="SHOT Visera Furious" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Visera Furious</h3>
@@ -1111,7 +1112,7 @@
         </a>
 
         <a href="producto-repuesto-visera-lite.html" class="product-card" data-category="repuestos" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/visera-lite-black.png" alt="SHOT Visera Lite" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/visera-lite-black.png" alt="SHOT Visera Lite" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Visera Lite</h3>
@@ -1120,7 +1121,7 @@
         </a>
 
         <a href="producto-repuesto-visera-speed.html" class="product-card" data-category="repuestos" data-segment="moto">
-            <div class="product-card-img"><div class="card-soon-badge">Próximamente</div><img src="productos/visera-speed-black.png" alt="SHOT Visera Speed" loading="lazy"></div>
+            <div class="product-card-img"><div class="card-new-badge">Nuevo</div><img src="productos/visera-speed-black.png" alt="SHOT Visera Speed" loading="lazy"></div>
             <div class="product-card-body">
                 <div class="product-card-category">Repuesto</div>
                 <h3>Visera Speed</h3>
@@ -1829,6 +1830,7 @@
       });
     })();
     </script>
+    <script src="/js/mobile-nav.js?v=1" defer></script>
     <script src="/js/whatsapp-widget.js?v=3" defer></script>
 </body>
 </html>

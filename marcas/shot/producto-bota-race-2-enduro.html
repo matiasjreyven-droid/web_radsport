@@ -735,7 +735,7 @@
             const color = COLORS.find(c => c.id === colorId);
             mainImg.src = color.angles[0];
             mainImg.alt = 'SHOT Race 2 Enduro ' + color.name;
-            currentColorEl.textContent = color.name + (color.soon ? ' · Próximamente' : '');
+            currentColorEl.textContent = color.name + (color.soon ? ' · Nuevo' : '');
             // Update swatches active state
             swatchesEl.querySelectorAll('.color-swatch').forEach(s => {
                 s.classList.toggle('active', s.dataset.colorId === colorId);
