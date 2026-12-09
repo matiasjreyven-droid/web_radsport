@@ -24,11 +24,15 @@
     .nav-links li{ width:100%; }
     .nav-links a{ display:block; padding:.95rem 1.4rem; font-size:.82rem; border-bottom:1px solid #f1f1f1; }
 
-    /* Brand-bar: que entren TODAS las marcas (envuelve en vez de scroll oculto) */
-    .brand-bar{ flex-wrap:wrap; overflow-x:visible; gap:.55rem .9rem; padding:4.8rem .9rem 1rem; min-height:0; }
-    .brand-bar a:not(.brand-all){ flex:0 0 58px !important; width:58px !important; }
-    .brand-bar a:not(.brand-all) img{ max-height:32px !important; }
-    .brand-bar a.brand-all{ padding:.4rem 1rem; font-size:.68rem; letter-spacing:2px; }
+    /* Brand-bar: una sola fila que se desliza (como los filtros), con logos
+       más grandes en vez de amontonados en varias filas chicas. */
+    .brand-bar{ flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; gap:1.1rem;
+        padding:4.8rem 1rem 1rem; min-height:0; scroll-snap-type:x proximity;
+        -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+    .brand-bar::-webkit-scrollbar{ display:none; }
+    .brand-bar a:not(.brand-all){ flex:0 0 76px !important; width:76px !important; scroll-snap-align:start; }
+    .brand-bar a:not(.brand-all) img{ max-height:44px !important; }
+    .brand-bar a.brand-all{ flex:0 0 auto; padding:.5rem 1.1rem; font-size:.7rem; letter-spacing:2px; scroll-snap-align:start; }
 
     /* Header sin el hueco heredado (la brand-bar ya libera el nav fijo) */
     .page-header{ padding:1.1rem 1.2rem .3rem !important; }
