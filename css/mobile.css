@@ -35,6 +35,11 @@
     .search-bar{ padding:0 1.2rem; }
     .filters{ padding:0 1.2rem; gap:.45rem; }
 
+    /* Barra de segmentos (Todos/Moto/ATV…): segmented control compacto,
+       no el pill negro gigante con el texto partido en vertical */
+    .segment-tabs{ width:calc(100% - 2.4rem); margin:1rem auto 1.3rem; border-radius:12px; }
+    .segment-tab{ flex:1; padding:.6rem .35rem; font-size:.64rem; letter-spacing:.03em;
+        text-align:center; white-space:nowrap; }
     /* segment-tabs con un solo "Todos" es redundante en mobile (lo marca el JS) */
     .segment-tabs.is-single{ display:none !important; }
 }
