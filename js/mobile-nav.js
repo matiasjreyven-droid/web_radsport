@@ -42,6 +42,17 @@
 
     var st = document.getElementById("segmentTabs");
     if (st && st.querySelectorAll(".segment-tab").length <= 1) st.classList.add("is-single");
+
+    // En mobile la brand-bar es una fila deslizable: dejar la marca activa
+    // centrada/visible al cargar, para que se vea en qué marca estás parado.
+    var bb = document.querySelector(".brand-bar");
+    if (bb && bb.scrollWidth > bb.clientWidth + 4) {
+      var act = bb.querySelector("a.active");
+      if (act) {
+        var bbR = bb.getBoundingClientRect(), aR = act.getBoundingClientRect();
+        bb.scrollLeft += (aR.left - bbR.left) - (bb.clientWidth - aR.width) / 2;
+      }
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
